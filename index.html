@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cipher Security Lab</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>🔐 Cipher Security Lab</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#vernam">Vernam</a>
+        <a href="#railfence">Rail Fence</a>
+        <a href="#security">Security</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to Cipher Security Lab</h1>
+    <h2>Explore the World of Cryptography</h2>
+    <p>Learn, encrypt and decrypt messages using two classical encryption algorithms.</p>
+    <a href="#vernam" class="btn">Explore Ciphers</a>
+</section>
+
+<section id="vernam">
+    <h1>Vernam Cipher</h1>
+    <p>Vernam Cipher combines plaintext with a secret key to produce ciphertext.</p>
+
+    <label>Enter Message</label>
+    <textarea id="vernamText" placeholder="Enter your message">HELLO</textarea>
+
+    <label>Enter Key</label>
+    <input type="text" id="vernamKey" value="KEYAB">
+
+    <button id="vernamEncrypt">Encrypt</button>
+    <button id="vernamDecrypt">Decrypt</button>
+
+    <h3>Result:</h3>
+    <p id="vernamResult"></p>
+    <p id="vernamStatus"></p>
+</section>
+
+<section id="railfence">
+    <h1>Rail Fence Cipher</h1>
+    <p>Rail Fence encrypts messages by arranging letters in a zigzag pattern.</p>
+
+    <label>Enter Message</label>
+    <textarea id="railText">HELLOWORLD</textarea>
+
+    <label>Number of Rails</label>
+    <input type="number" id="railCount" value="3" min="2">
+
+    <button id="railEncrypt">Encrypt</button>
+    <button id="railDecrypt">Decrypt</button>
+
+    <h3>Result:</h3>
+    <p id="railResult"></p>
+    <pre id="railPattern"></pre>
+    <p id="railStatus"></p>
+</section>
+
+<section id="security">
+    <h1>Security Analysis</h1>
+
+    <h2>Vernam Cipher</h2>
+    <p>Attacks: Key reuse, weak key and key compromise.</p>
+    <p>Countermeasures: Use a random, secret key and never reuse a One-Time Pad key.</p>
+
+    <h2>Rail Fence Cipher</h2>
+    <p>Attacks: Brute force and known-plaintext analysis.</p>
+    <p>Countermeasures: Do not use it for sensitive data. Use modern authenticated encryption instead.</p>
+</section>
+
+<footer>
+    <p>Information Security Project | Cipher Security Lab</p>
+</footer>
+
+<script src="js/vernam.js"></script>
+<script src="js/railfence.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
+
